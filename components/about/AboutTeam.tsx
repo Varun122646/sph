@@ -15,7 +15,7 @@ export function AboutTeam() {
         <Reveal>
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
             <div>
-              <p className="eyebrow">Curators in Residence</p>
+              <p className="eyebrow">The People · The Partners</p>
               <h2 className="h-display mt-5 max-w-[20ch] text-4xl text-ink sm:text-5xl md:text-6xl">
                 The custodians{" "}
                 <span className="font-serif italic text-gold-warm">
@@ -24,8 +24,8 @@ export function AboutTeam() {
               </h2>
             </div>
             <p className="max-w-sm font-serif text-base italic leading-relaxed text-ink/65">
-              Each curator lives where they curate. Each holds keys, voices, and
-              relationships that do not appear in any guide.
+              Founded and run by the Jhaveris from Mumbai — backed by a bench of
+              certified destination specialists and preferred hotel programs.
             </p>
           </div>
         </Reveal>

@@ -120,10 +120,11 @@ export function Hero() {
           <div className="col-span-2 max-w-md">
             <div className="hairline mb-4 bg-gradient-to-r from-white/40 via-white/15 to-transparent" />
             <p className="font-serif text-base italic leading-relaxed text-bone-100/80">
-              &ldquo;The only travel house that understood our pace, our quiet, our exacting
-              standard.&rdquo;
+              &ldquo;Sunday Pure offers a flexible, one-solution approach for both
+              affordable and luxury vacations — book the destination you&apos;ll want to
+              travel to.&rdquo;
             </p>
-            <p className="eyebrow mt-3 text-mustard-200">— Departures, 2024</p>
+            <p className="eyebrow mt-3 text-mustard-200">— Condé Nast Traveller, India</p>
           </div>
           <div className="flex flex-col items-end gap-2 text-right text-bone-100/70">
             <span className="eyebrow text-mustard-200">Scroll</span>

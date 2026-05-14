@@ -2,40 +2,44 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
-import { ReactNode, useEffect, useState } from "react";
+import { ReactNode, useEffect, useRef, useState } from "react";
+
+const COVER_MS = 650;
+const HOLD_MS = 80;
 
 export function PageTransition({ children }: { children: ReactNode }) {
   const pathname = usePathname();
-  const [pageKey, setPageKey] = useState(pathname);
+  const [renderedChildren, setRenderedChildren] = useState(children);
   const [showCurtain, setShowCurtain] = useState(false);
+  const lastPath = useRef(pathname);
 
   useEffect(() => {
-    if (pathname === pageKey) return;
+    if (pathname === lastPath.current) {
+      setRenderedChildren(children);
+      return;
+    }
+
     setShowCurtain(true);
-    const t = setTimeout(() => {
-      setPageKey(pathname);
-      setShowCurtain(false);
+
+    const swap = setTimeout(() => {
+      lastPath.current = pathname;
+      setRenderedChildren(children);
       window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
-    }, 650);
-    return () => clearTimeout(t);
-  }, [pathname, pageKey]);
+    }, COVER_MS + HOLD_MS);
+
+    const uncover = setTimeout(() => {
+      setShowCurtain(false);
+    }, COVER_MS + HOLD_MS + 30);
+
+    return () => {
+      clearTimeout(swap);
+      clearTimeout(uncover);
+    };
+  }, [pathname, children]);
 
   return (
     <>
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={pageKey}
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0 }}
-          transition={{
-            duration: 0.7,
-            ease: [0.22, 1, 0.36, 1],
-          }}
-        >
-          {children}
-        </motion.div>
-      </AnimatePresence>
+      {renderedChildren}
 
       <AnimatePresence>
         {showCurtain && (
@@ -45,7 +49,7 @@ export function PageTransition({ children }: { children: ReactNode }) {
               className="pointer-events-none fixed inset-x-0 top-0 z-[100] h-1/2 origin-top bg-ink"
               initial={{ scaleY: 0 }}
               animate={{ scaleY: 1 }}
-              exit={{ scaleY: 0, transformOrigin: "top" }}
+              exit={{ scaleY: 0 }}
               transition={{ duration: 0.65, ease: [0.83, 0, 0.17, 1] }}
             />
             <motion.div
@@ -53,7 +57,7 @@ export function PageTransition({ children }: { children: ReactNode }) {
               className="pointer-events-none fixed inset-x-0 bottom-0 z-[100] h-1/2 origin-bottom bg-ink"
               initial={{ scaleY: 0 }}
               animate={{ scaleY: 1 }}
-              exit={{ scaleY: 0, transformOrigin: "bottom" }}
+              exit={{ scaleY: 0 }}
               transition={{ duration: 0.65, ease: [0.83, 0, 0.17, 1] }}
             />
             <motion.div
@@ -62,7 +66,7 @@ export function PageTransition({ children }: { children: ReactNode }) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.35, delay: 0.2 }}
+              transition={{ duration: 0.3, delay: 0.2 }}
             >
               <span className="font-display text-3xl italic text-mustard sm:text-4xl">
                 Sunday

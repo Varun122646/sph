@@ -233,7 +233,7 @@ export const blogs: BlogPost[] = [
     date: "2025-03-14",
     readTime: "7 min",
     cover:
-      "https://images.unsplash.com/photo-1517821362941-f7f753ec5b59?auto=format&fit=crop&w=2000&q=80",
+      "https://plus.unsplash.com/premium_photo-1697730005023-b37c4b835e94?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     body: [
       {
         type: "paragraph",

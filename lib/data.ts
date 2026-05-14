@@ -10,34 +10,34 @@ export const destinations: Destination[] = [
   {
     id: "africa",
     name: "Africa",
-    tagline: "The Cradle of Life",
+    tagline: "South Africa · Kenya",
     image:
       "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1400&q=80",
-    count: "14 Atelier Journeys",
+    count: "Safari & Wilderness",
   },
   {
-    id: "asia",
-    name: "Asia",
-    tagline: "Timeless Mystique",
+    id: "asia-pacific",
+    name: "Asia–Pacific",
+    tagline: "Thailand · Bhutan · Australia",
     image:
       "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1400&q=80",
-    count: "22 Atelier Journeys",
+    count: "Heritage & Wellness",
   },
   {
-    id: "americas",
-    name: "Americas",
-    tagline: "New World Grandeur",
+    id: "middle-east",
+    name: "Middle East",
+    tagline: "Oman · Jordan · AlUla",
     image:
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1400&q=80",
-    count: "18 Atelier Journeys",
+      "https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=1400&q=80",
+    count: "Ancient Worlds",
   },
   {
-    id: "oceania",
-    name: "Oceania",
-    tagline: "Pacific Dreams",
+    id: "indian-ocean",
+    name: "Indian Ocean",
+    tagline: "Maldives · Seychelles · Mauritius",
     image:
       "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1400&q=80",
-    count: "9 Atelier Journeys",
+    count: "Private Atolls",
   },
 ];
 
@@ -53,26 +53,26 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    id: "paris",
-    eyebrow: "Exclusive Dossier",
-    title: "Parisian Midnight Trysts",
+    id: "thailand",
+    eyebrow: "Signature Dossier",
+    title: "Treasure Thailand",
     description:
-      "Experience the hidden salons and private museum tours of the Rive Gauche, accessible only to the Sunday Pure inner circle. A choreographed evening curated by your private cultural director.",
+      "Bangkok to Phuket via Chiang Mai and the Similan Islands — private yacht to the James Bond islands, helicopter over Phang Nga Bay, Tamarind Spa at Koh Samui. Curated by the Tourism Authority of Thailand and Sunday Pure.",
     image:
-      "https://images.unsplash.com/photo-1431274172761-fca41d930114?auto=format&fit=crop&w=1600&q=80",
-    meta: "Paris, France",
-    duration: "5 Nights",
+      "https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?auto=format&fit=crop&w=1600&q=80",
+    meta: "Bangkok · Chiang Mai · Phuket",
+    duration: "10 Nights",
   },
   {
-    id: "ubud",
-    eyebrow: "Wellness Escape",
-    title: "Ubud Sanctuary Reborn",
+    id: "alula",
+    eyebrow: "Heritage Escape",
+    title: "AlUla — A Journey Through Time",
     description:
-      "A seven-day immersion into silent meditation and Ayurvedic cleansing, set within a private 14th-century estate hidden in the upper jungle canopy of Bali.",
+      "Hegra, Saudi Arabia's first UNESCO World Heritage Site. Ancient Nabataean tombs, hot-air balloons over canyons, Habitas tented retreats. Composed in partnership with the Royal Commission for AlUla.",
     image:
-      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1600&q=80",
-    meta: "Bali, Indonesia",
-    duration: "7 Nights",
+      "https://images.unsplash.com/photo-1604999333679-b86d54738315?auto=format&fit=crop&w=1600&q=80",
+    meta: "AlUla, Saudi Arabia",
+    duration: "6 Nights",
   },
 ];
 
@@ -110,23 +110,23 @@ export const journalEntries = [
 ];
 
 export const pressLogos = [
-  "Condé Nast Traveler",
-  "Robb Report",
-  "Financial Times",
-  "Travel + Leisure",
-  "Departures",
-  "Forbes",
-  "Monocle",
-  "How To Spend It",
+  "Condé Nast Traveller",
+  "Forbes India",
+  "National Geographic Traveller",
+  "Vistara",
+  "Lonely Planet",
+  "GlobalSpa",
+  "Millionaireasia",
+  "Express Travelworld",
 ];
 
 export const concierges = [
-  "Marrakech",
-  "Kyoto",
-  "Reykjavík",
-  "Buenos Aires",
-  "Cape Town",
-  "Bhutan",
-  "Provence",
+  "Thailand",
+  "AlUla",
+  "Switzerland",
+  "Australia",
+  "South Africa",
+  "Japan",
+  "Canada",
   "Maldives",
 ];

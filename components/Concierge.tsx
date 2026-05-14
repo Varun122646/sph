@@ -6,14 +6,15 @@ import { ChevronDown, ArrowUpRight, Check } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const destinationsList = [
-  "The High Atlas Mountains, Morocco",
-  "Kyoto in Late Autumn, Japan",
-  "Patagonia & Estancias, Chile",
-  "Bhutan Royal Circuit",
-  "Maldives Private Atoll",
-  "Reykjavík & the Glacier Sound",
-  "Provence Lavender Season",
-  "Custom · Multi-Continent Odyssey",
+  "Thailand · Bangkok, Chiang Mai, Phuket",
+  "AlUla, Saudi Arabia",
+  "Switzerland · Swiss Travel System",
+  "Australia · Aussie Premier",
+  "South Africa & Safari",
+  "Japan · Heritage & Wellness",
+  "Canada · Coast to Coast",
+  "Maldives · Private Atoll",
+  "Custom · Multi-Country Itinerary",
 ];
 
 export function Concierge() {

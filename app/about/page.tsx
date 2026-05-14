@@ -12,7 +12,7 @@ import { AboutCta } from "@/components/about/AboutCta";
 export const metadata: Metadata = {
   title: "About the Atelier",
   description:
-    "Sunday Pure is a private atelier of curated travel. Read the founding philosophy, vision, and the team composing journeys since 2010.",
+    "Sunday Pure Holidays — a Mumbai-based holiday house composing customised journeys for FIT and corporate patrons across 59 countries since 2010. Founded by Jyot Jhaveri.",
 };
 
 export default function AboutPage() {
@@ -32,7 +32,7 @@ export default function AboutPage() {
             </span>
           </>
         }
-        description="Sunday Pure is a private atelier of curated travel — composed in Paris, residenced in eight cities, and accepting fewer than two hundred dossiers a year by design."
+        description="Sunday Pure Holidays is a private holiday house — founded in Mumbai in 2010, recognised across 59 countries, composing customised journeys for FIT and corporate patrons with affordable, flexible, co-created care."
         image="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?auto=format&fit=crop&w=2200&q=85"
       />
       <AboutManifesto />

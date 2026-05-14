@@ -14,18 +14,18 @@ export function Concierges() {
         <Reveal>
           <div className="grid grid-cols-1 items-end gap-8 md:grid-cols-2">
             <div>
-              <p className="eyebrow">Curators in Residence</p>
+              <p className="eyebrow">Destination Specialists</p>
               <h3 className="h-display mt-4 max-w-[18ch] text-3xl text-ink sm:text-4xl md:text-5xl">
-                Eight global ateliers,{" "}
+                Eight signature regions,{" "}
                 <span className="font-serif italic text-gold-warm">
                   one private number.
                 </span>
               </h3>
             </div>
             <p className="max-w-md font-serif text-base italic leading-relaxed text-ink/60">
-              Our curators live where they curate. Each is a former hotelier,
-              sommelier, or cultural attaché — present on the ground from the
-              moment your dossier begins.
+              Certified specialists across Aussie Premier, Swiss Travel Excellence,
+              South African, Canadian, Japan, California, Fiji, Qatar and more —
+              recognised by the tourism boards we represent.
             </p>
           </div>
         </Reveal>

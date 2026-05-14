@@ -39,9 +39,9 @@ export function AboutVision() {
                 <div className="border-l border-mustard/40 pl-6">
                   <p className="eyebrow text-gold-warm">Room I · Vision</p>
                   <p className="mt-3 font-serif text-lg leading-relaxed text-ink/75 md:text-xl">
-                    To be the most quietly trusted travel atelier in the world —
-                    the house chosen not for what it shows, but for what it knows
-                    to omit.
+                    To rise and to enlighten — the meaning of Sunday. A holiday
+                    house chosen not for what it shows, but for the care with
+                    which it co-creates.
                   </p>
                 </div>
               </BlurReveal>
@@ -49,9 +49,9 @@ export function AboutVision() {
                 <div className="border-l border-mustard/40 pl-6">
                   <p className="eyebrow text-gold-warm">Room II · Mission</p>
                   <p className="mt-3 font-serif text-lg leading-relaxed text-ink/75 md:text-xl">
-                    To compose, by hand, fewer than two hundred private dossiers
-                    per year — each unrepeatable, each archived, each held to a
-                    standard of tactile precision.
+                    To compose customised journeys for FIT and corporate patrons —
+                    affordable, flexible, qualitatively superior — without ever
+                    making the patron feel comfort has been sacrificed.
                   </p>
                 </div>
               </BlurReveal>
@@ -59,9 +59,9 @@ export function AboutVision() {
                 <div className="border-l border-mustard/40 pl-6">
                   <p className="eyebrow text-gold-warm">Room III · Patronage</p>
                   <p className="mt-3 font-serif text-lg leading-relaxed text-ink/75 md:text-xl">
-                    To remain small enough that every patron knows their curator
-                    by voice — and every curator knows their patron's threshold
-                    by name.
+                    One private number connects you to a professional team that
+                    speaks your language — international and domestic, every
+                    reservation fully in order.
                   </p>
                 </div>
               </BlurReveal>
@@ -111,7 +111,7 @@ export function AboutVision() {
                 className="col-span-6 aspect-[16/8] overflow-hidden rounded-[28px]"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1452457436390-3c5dad4c2ca8?auto=format&fit=crop&w=2000&q=80"
+                  src="https://images.unsplash.com/photo-1778546977918-9bfcb18cddf3?auto=format&fit=crop&w=1400&q=80"
                   alt=""
                   width={1600}
                   height={800}

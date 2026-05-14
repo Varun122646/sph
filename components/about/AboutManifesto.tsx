@@ -5,10 +5,10 @@ import { CountUp } from "../CountUp";
 import { Reveal } from "../Reveal";
 
 const stats = [
-  { value: 15, label: "Years curating", suffix: "+" },
-  { value: 8, label: "Resident ateliers" },
-  { value: 1400, label: "Hand-crafted dossiers", suffix: "+" },
-  { value: 98, label: "Patron return rate", suffix: "%" },
+  { value: 16, label: "Years curating", suffix: "+" },
+  { value: 59, label: "Countries served" },
+  { value: 3, label: "Awards in 2020" },
+  { value: 1, label: "Curator per dossier" },
 ];
 
 export function AboutManifesto() {
@@ -28,18 +28,19 @@ export function AboutManifesto() {
 
           <Reveal delay={0.1} className="md:col-span-7">
             <p className="font-serif text-xl leading-relaxed text-ink/75 md:text-2xl">
-              Sunday Pure was founded in 2010 on a single principle —{" "}
+              Sunday Pure Holidays was founded in Mumbai in February 2010 on a
+              single principle —{" "}
               <span className="text-gold-warm italic">
-                travel is private commission, not retail.
+                travel is co-created, not catalogued.
               </span>{" "}
-              For fifteen quiet years, we have refused to scale, to advertise, or
-              to list our partners. We do not run promotions. We do not chase
-              algorithms. We accept fewer than two hundred dossiers per year, and
-              every one is composed by hand.
+              For sixteen quiet years, our admin office has cared for FIT and
+              corporate patrons across 59 countries. We do not chase algorithms.
+              Every dossier passes through a human curator who speaks your
+              language and remains yours.
             </p>
             <p className="mt-6 font-serif text-lg leading-relaxed text-ink/55">
               What follows is not a brochure. It is a slow walk through the
-              house, the philosophy, and the eight curators who keep it.
+              house, the philosophy, and the team behind it.
             </p>
           </Reveal>
         </div>

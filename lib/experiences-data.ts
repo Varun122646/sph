@@ -11,7 +11,7 @@ export const moments: Moment[] = [
   {
     id: "atlas-rooftop",
     image:
-      "https://images.unsplash.com/photo-1539020140153-e479b8c5d72e?auto=format&fit=crop&w=1600&q=80",
+      "https://plus.unsplash.com/premium_photo-1674156433236-2338418ec4d9?auto=format&fit=crop&w=1600&q=80",
     title: "Rooftop Tea Above Imlil",
     location: "Atlas Mountains, Morocco",
     category: "Wellness",
@@ -92,7 +92,7 @@ export const moments: Moment[] = [
   {
     id: "amalfi-coast",
     image:
-      "https://images.unsplash.com/photo-1496942656747-5641f7fc41fc?auto=format&fit=crop&w=1600&q=80",
+      "https://plus.unsplash.com/premium_photo-1677359734743-231e33b5c7d3?auto=format&fit=crop&w=1600&q=80",
     title: "A Private Coastline, by Boat",
     location: "Amalfi, Italy",
     category: "Sanctuary",

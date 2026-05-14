@@ -164,11 +164,11 @@ export function Navigation() {
             <div className="editorial-container mt-16 grid grid-cols-2 gap-6 text-xs text-bone-200/60">
               <div>
                 <p className="eyebrow mb-2 text-mustard-200">Atelier</p>
-                <p>1, Rue de l&apos;Atelier<br />Paris · Kyoto · Cape Town</p>
+                <p>Office 213, Tardeo Main Road<br />Mumbai 400 034, India</p>
               </div>
               <div>
                 <p className="eyebrow mb-2 text-mustard-200">Contact</p>
-                <p>concierge@sundaypure.com<br />+33 (0)1 87 24 10 00</p>
+                <p>info@sundaypureholidays.com<br />+91 99206 05550</p>
               </div>
             </div>
           </motion.div>

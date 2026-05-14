@@ -54,8 +54,13 @@ export function Footer() {
           <div>
             <Logo variant="light" />
             <p className="mt-6 max-w-sm font-serif text-base italic leading-relaxed text-bone-100/65 md:text-lg">
-              A private atelier of curated journeys. Composed quietly since 2010,
-              from Paris, Kyoto & Cape Town.
+              A private holiday house of curated journeys. Composed quietly from
+              Mumbai since 2010, serving patrons across 59 countries.
+            </p>
+            <p className="mt-4 max-w-sm text-[11px] uppercase tracking-widest2 text-bone-100/55">
+              Office No. 213, 2nd Floor, Air Condition Market,<br />
+              Tardeo Main Road, Mumbai — 400 034<br />
+              +91 99206 05550 · +91 22 6529 2950
             </p>
 
             <form className="mt-8 flex max-w-sm items-center gap-2 rounded-full border border-white/15 bg-white/5 p-1.5 backdrop-blur-md focus-within:border-mustard">
@@ -73,7 +78,7 @@ export function Footer() {
               </button>
             </form>
             <p className="mt-3 text-[11px] uppercase tracking-widest2 text-bone-100/40">
-              Quarterly · Print &amp; Letterpress · 8 dispatches/year
+              Quarterly Dispatches · Curated Experiences · Member Updates
             </p>
           </div>
 
@@ -104,8 +109,8 @@ export function Footer() {
 
         <div className="mt-16 flex flex-col items-start justify-between gap-6 border-t border-white/10 pt-8 md:flex-row md:items-center">
           <p className="text-[11px] uppercase tracking-widest2 text-bone-100/45">
-            © {new Date().getFullYear()} Sunday Pure Holidays · A Sunday Pure
-            Society Atelier · All Rights Reserved
+            © {new Date().getFullYear()} Sunday Pure Holidays® · Mumbai, India ·
+            All Rights Reserved
           </p>
           <div className="flex items-center gap-4">
             <a
@@ -123,7 +128,7 @@ export function Footer() {
               <Globe size={15} />
             </a>
             <a
-              href="mailto:concierge@sundaypure.com"
+              href="mailto:info@sundaypureholidays.com"
               aria-label="Email the concierge"
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-bone-100/70 transition hover:border-mustard hover:bg-mustard hover:text-ink"
             >

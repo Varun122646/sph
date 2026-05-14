@@ -119,16 +119,16 @@ function ExperienceCard({
               className="transition-transform duration-500 group-hover/cta:rotate-45"
             />
           </a>
-          <div className="flex -space-x-2">
+          <div className="flex -space-x-2 hidden">
             {[1, 2, 3].map((id) => (
               <span
                 key={id}
                 className="inline-block h-7 w-7 rounded-full border-2 border-white bg-gradient-to-br from-mustard-200 to-mustard-500"
               />
             ))}
-            <span className="ml-3 inline-flex items-center text-[10px] font-medium uppercase tracking-widest2 text-ink/50">
+            {/* <span className="ml-3 inline-flex items-center text-[10px] font-medium uppercase tracking-widest2 text-ink/50">
               4 curators
-            </span>
+            </span> */}
           </div>
         </div>
       </div>

@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { aboutTimeline } from "@/lib/about-data";
 import { Reveal } from "../Reveal";
+import Image from "next/image";
 
 export function AboutTimeline() {
   const ref = useRef<HTMLDivElement>(null);
@@ -19,7 +20,8 @@ export function AboutTimeline() {
       className="relative overflow-hidden bg-bone-100 py-24 md:py-32 lg:py-40"
     >
       <div className="editorial-container">
-        <Reveal>
+
+        <Reveal className="">
           <p className="eyebrow">A Chronicle · 2010 → 2025</p>
           <h2 className="h-display mt-5 max-w-[20ch] text-4xl text-ink sm:text-5xl md:text-6xl">
             Fifteen quiet years,{" "}
@@ -38,7 +40,7 @@ export function AboutTimeline() {
 
           <ul className="space-y-14 md:space-y-20">
             {aboutTimeline.map((t, i) => {
-              const isRight = i % 2 === 1;
+              const isRight = i % 2 === 2;
               return (
                 <motion.li
                   key={t.year}
@@ -73,6 +75,14 @@ export function AboutTimeline() {
             })}
           </ul>
         </div>
+
+                <Image
+        className="inset-2 absolute z-0 top-0 left-0 w-full h-full object-cover opacity-10"
+          src="https://plus.unsplash.com/premium_photo-1661311950994-d263ea9681a1?q=80&w=1470&auto=format&fit=crop"
+          alt="Timeline"
+          width={1470}
+          height={822}
+        />
       </div>
     </section>
   );

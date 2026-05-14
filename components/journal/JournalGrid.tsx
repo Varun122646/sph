@@ -63,7 +63,7 @@ export function JournalGrid() {
             ))}
           </div>
 
-          <div className="relative w-full md:w-64">
+          <div className="relative w-full md:w-64 hidden">
             <Search
               size={14}
               className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-ink/45"

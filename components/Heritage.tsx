@@ -5,17 +5,17 @@ import { Award, Star, Sparkles, Compass } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const accolades = [
-  { icon: Award, label: "Élite Member" },
-  { icon: Star, label: "Condé Nast Gold" },
-  { icon: Sparkles, label: "Virtuoso Atelier" },
-  { icon: Compass, label: "Forbes Five-Key" },
+  { icon: Award, label: "LUX Life · 2020" },
+  { icon: Star, label: "CEO Today · 2020" },
+  { icon: Sparkles, label: "TravTour IMA · 2020" },
+  { icon: Compass, label: "Aussie Specialist Premier" },
 ];
 
 const stats = [
-  { value: "15", label: "Years curating" },
-  { value: "62", label: "Private guides" },
-  { value: "1,400+", label: "Hand-crafted journeys" },
-  { value: "98%", label: "Returning patrons" },
+  { value: "16", label: "Years curating" },
+  { value: "59", label: "Countries served" },
+  { value: "3", label: "Awards in 2020 alone" },
+  { value: "1", label: "Co-created at a time" },
 ];
 
 export function Heritage() {
@@ -78,16 +78,16 @@ export function Heritage() {
             <div>
               <p className="eyebrow">Our Heritage of Precision</p>
               <h2 className="h-display mt-5 max-w-[24ch] text-3xl text-ink sm:text-4xl md:text-5xl">
-                Fifteen quiet years of orchestrating travel as a{" "}
+                Sixteen quiet years of orchestrating travel as a{" "}
                 <span className="font-serif italic text-gold-warm">
                   private craft.
                 </span>
               </h2>
               <p className="mt-6 max-w-[60ch] font-serif text-lg leading-relaxed text-ink/70 md:text-xl">
-                Since 2010, Sunday Pure has operated as a private atelier for the
-                discerning traveler. We do not sell trips — we curate legacies.
-                Every detail, from the thread count of your linens to the vintage
-                of your sunset toast, is choreographed with tactile precision.
+                Founded in Mumbai in February 2010 by Jyot Jhaveri, Sunday Pure
+                Holidays composes customised journeys for FIT and corporate patrons —
+                affordable, flexible, co-created. Three distinguished awards in 2020
+                alone. Today, recognised across 59 countries and counting.
               </p>
 
               <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-4">

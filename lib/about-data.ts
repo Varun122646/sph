@@ -6,13 +6,13 @@ export const aboutValues = [
   },
   {
     number: "02",
-    title: "Discretion as Discipline",
-    text: "Our client list is private. Our partners are private. Our success is measured in silence.",
+    title: "Co-Created With Care",
+    text: "Every journey is built in conversation with the patron. No two itineraries leave our desk identical.",
   },
   {
     number: "03",
     title: "Tactile Precision",
-    text: "Every linen, every thread, every threshold is auditioned before it enters your journey.",
+    text: "Every linen, every threshold, every transfer is auditioned before it enters your journey.",
   },
   {
     number: "04",
@@ -34,74 +34,76 @@ export const aboutValues = [
 export const aboutTimeline = [
   {
     year: "2010",
-    title: "The Atelier Opens, Quietly",
-    text: "Founded by Léa Saint-Germain in a single studio above Rue de Seine, with three clients, two notebooks, and one telephone.",
+    title: "Sunday Pure Holidays Founded",
+    text: "Jyot Jhaveri opens Sunday Pure Holidays in Mumbai — 'Sunday', the day of the Sun, to rise and to enlighten. A holiday house built on co-created journeys for FIT and corporate travellers.",
   },
   {
-    year: "2013",
-    title: "First Curator in Residence",
-    text: "Yumi Tanaka joins as curator for Kyoto. Sunday Pure's residence model — curators living on the ground, year-round — is born.",
+    year: "2014",
+    title: "Forbes India Marquee Feature",
+    text: "Director Purvi Jhaveri profiled in the Forbes India Marquee Supplement. The atelier's MICE work in Bordeaux for France becomes a touchstone case study.",
   },
   {
-    year: "2016",
-    title: "Featured in Condé Nast Gold",
-    text: "Quietly named to the Gold List for three consecutive years, despite a long-standing refusal to advertise.",
+    year: "2017",
+    title: "Canada 150 — Mumbai",
+    text: "Jyot Jhaveri represents the atelier at the Canada 150 reception hosted by the Consulate General of Canada, alongside Bardish Chagger, Canada's Minister of Small Business and Tourism.",
   },
   {
-    year: "2019",
-    title: "The Journal Begins",
-    text: "First letterpress edition of The Sunday Pure Journal sent to 412 patrons. Today it sits at eight dispatches per year.",
+    year: "2020",
+    title: "Three Distinguished Awards",
+    text: "LUX Life — Best Outbound Travel Company, Western India & LUX Excellence Award for Customised Honeymoon Itineraries. CEO Today — Leading Destination Management Company, India. TravTour Mice IMA — Best Luxury Tour Operator.",
   },
   {
-    year: "2022",
-    title: "Eight Ateliers Worldwide",
-    text: "Curator residences established in Marrakech, Kyoto, Reykjavík, Buenos Aires, Cape Town, Bhutan, Provence, and Maldives.",
+    year: "2023",
+    title: "Recognised by Turespaña",
+    text: "Jyot Jhaveri receives the Award for Promoting Tourism to Spain from Mr. Fernando Heredia, Consul General of Spain to Mumbai, alongside Ms. Elisa Robles, Director of Turespaña Mumbai.",
   },
   {
     year: "2025",
-    title: "1,400+ Dossiers, 98% Return",
-    text: "Today, the atelier orchestrates fewer than two hundred journeys per year — by design, by discipline, by patronage.",
+    title: "59 Countries & Counting",
+    text: "An atelier of preferred travel designers — XO Private Asia, Aussie Specialist Premier, Swiss Travel System Excellence Expert, South African, Canadian, Japan, California, Aussie & Fiji Specialists.",
   },
 ];
 
 export const team = [
   {
-    name: "Léa Saint-Germain",
-    role: "Founder & Atelier Director",
+    name: "Jyot Jhaveri",
+    role: "Founder & Director",
     image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80",
-    bio: "A former cultural attaché in Kyoto, Léa founded the atelier in 2010 on a single principle: travel as private commission.",
+      "https://d14k1d0ecj3g0p.cloudfront.net/wp-content/uploads/2025/07/Purvi-Jyot-Jhaveri.webp",
+    bio: "Founded Sunday Pure Holidays in February 2010. Recognised by Turespaña (2023) for promoting Spain; received the Canada 150 honour from the Minister of Small Business and Tourism. Shangri-La Hotels Specialist.",
   },
   {
-    name: "Yumi Tanaka",
-    role: "Curator · Kyoto",
+    name: "Purvi Jhaveri",
+    role: "Director",
     image:
-      "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=80",
-    bio: "Seventh-generation Kyotoite. Former tea-house apprentice. Custodian of relationships that do not exist on any list.",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGFUv5iUrDBhjisHv7clGr9YnbqXdvaqvZQ&s",
+    bio: "Recipient of the Women Entrepreneur Award. Premier Aussie Specialist, Swiss Travel System Excellence Expert 2024. Voice of the atelier in Express Travelworld, Forbes India and National Geographic Traveller.",
   },
   {
-    name: "Inès Vaugirard",
-    role: "Curator · Marrakech",
+    name: "The Curator Bench",
+    role: "Destination Specialists",
     image:
-      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80",
-    bio: "Restorer of riads. Lecturer on Berber architecture. Speaks four dialects of the Atlas, and serves the best mint tea in Imlil.",
+      "https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?q=80&w=1470?auto=format&fit=crop&w=900&q=80",
+    bio: "Certified across South Africa, Canada, Japan, Fiji, California, Australia (Melbourne & Aussie), New Zealand, Qatar, Abu Dhabi and the USA Discovery Program — 59 countries served and counting.",
   },
   {
-    name: "Tomás Errázuriz",
-    role: "Curator · Buenos Aires",
+    name: "Preferred Partners",
+    role: "Hotel & Travel Programs",
     image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
-    bio: "Fourth-generation estancia owner. Holds the only set of keys to a glacier-side refugio not accessible by road.",
+      "https://images.unsplash.com/photo-1652348716053-3447e551dd1f?q=80&w=735?auto=format&fit=crop&w=900&q=80",
+    bio: "Accor Hera, I Prefer Hotel Rewards, Leading Hotels of the World, Shangri-La Group, Anantara Journeys, Meliá Pro, and XO Private — the B2B platform connecting the world of luxury travel.",
   },
 ];
 
 export const aboutPress = [
-  { name: "Condé Nast Traveler", note: "Gold List · 2019, 2021, 2023, 2025" },
-  { name: "Robb Report", note: "Best of the Best · 2022" },
-  { name: "Departures", note: "Atelier of the Year · 2024" },
-  { name: "Travel + Leisure", note: "A-List · 2018 — 2025" },
-  { name: "Financial Times", note: "How to Spend It · Feature 2023" },
-  { name: "Monocle", note: "Top 100 Atelier Brands · 2024" },
+  { name: "LUX Life Magazine", note: "Best Outbound Travel Co. · Western India, 2020" },
+  { name: "CEO Today", note: "Leading Destination Management Company · India, 2020" },
+  { name: "TravTour Mice — IMA", note: "Best Luxury Tour Operator · 2020" },
+  { name: "Forbes India Marquee", note: "Testimonial Feature · May 2012" },
+  { name: "Condé Nast Traveller", note: "India · Bespoke Travel Specialists" },
+  { name: "National Geographic Traveller", note: "India · Vol. 8, Issue 1, July 2019" },
+  { name: "Vistara Inflight", note: "July 2019 · Wanderlust Feature" },
+  { name: "Lonely Planet India", note: "Rediscover Rejuvenation · Sept 2019" },
 ];
 
 export const aboutPhilosophy = [
@@ -110,11 +112,11 @@ export const aboutPhilosophy = [
     text: "An itinerary is a list; a dossier is a composition. Our work begins where the brochure ends — with a conversation, a hand-written page, a pause held over coffee.",
   },
   {
-    title: "We honour time as material.",
-    text: "Our patrons are people for whom time has become the most expensive currency. The atelier is built to spend it well — slowly, deliberately, without sound.",
+    title: "We co-create with our patrons.",
+    text: "Sunday Pure firmly believes in keeping our activities focused — qualitative superiority, personalised service, and a trip that fits your wishes. We sew it up together.",
   },
   {
-    title: "We choose to remain small.",
-    text: "Sunday Pure has accepted, since 2018, fewer than two hundred clients per year. We have no plans to grow. Scale is not the vocation.",
+    title: "Affordable without sacrifice.",
+    text: "Unique is our approach of affordable and flexible tours. We help you save travel costs without ever making you feel comfort has been compromised.",
   },
 ];

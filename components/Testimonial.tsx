@@ -7,21 +7,21 @@ import { Quote, ArrowLeft, ArrowRight } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "Sunday Pure does not deliver an itinerary — they deliver a feeling. Every threshold, every silence, every glance of light was already accounted for before we arrived.",
-    author: "M. Laurent",
-    location: "Patron · Paris",
+      "With a vision to make luxury travel affordable and flexible for Indian travellers, Jyot and Purvi Jhaveri set into motion the Sunday story — focusing purely on innovation and ethics in business.",
+    author: "Reema Lokesh",
+    location: "Express Travelworld · Corporate File",
   },
   {
     quote:
-      "The atelier model is rare in this industry. Theirs is the only travel house I trust with my mother, my children, and my anniversary — in the same year.",
-    author: "S. Okafor",
-    location: "Patron · London",
+      "Luxury travel as we see it today is about experience; it's about how you feel the wonder. It evolves around enrichment, exclusivity and authenticity. It's all about co-creating an ideal meaningful trip.",
+    author: "Purvi Jhaveri",
+    location: "Director · Express Travelworld",
   },
   {
     quote:
-      "Booking with Sunday Pure feels less like planning and more like commissioning a private composition. Four journeys in, and the precision still astonishes.",
-    author: "A. Kobayashi",
-    location: "Patron · Kyoto",
+      "Adding the Sunday Pure Holidays touch can help elevate your vacation into an experience of bliss — and leave you with bags full of precious memories.",
+    author: "Peaklife Magazine",
+    location: "Amazing Thailand × Sunday Pure",
   },
 ];
 
