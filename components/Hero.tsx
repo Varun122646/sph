@@ -101,7 +101,7 @@ export function Hero() {
               Begin Your Journey
               <ArrowDown size={14} strokeWidth={2.2} className="rotate-[-45deg]" />
             </a>
-            <button
+            {/* <button
               type="button"
               className="group inline-flex items-center gap-3 text-bone-100 transition hover:text-mustard-200"
               aria-label="Watch the atelier film"
@@ -112,7 +112,7 @@ export function Hero() {
               <span className="text-[11px] font-semibold uppercase tracking-widest2">
                 The Atelier Film · 2:24
               </span>
-            </button>
+            </button> */}
           </motion.div>
         </div>
 
