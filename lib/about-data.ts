@@ -68,15 +68,13 @@ export const team = [
   {
     name: "Jyot Jhaveri",
     role: "Founder & Director",
-    image:
-      "https://d14k1d0ecj3g0p.cloudfront.net/wp-content/uploads/2025/07/Purvi-Jyot-Jhaveri.webp",
+    image: "/jyot.jpg",
     bio: "Founded Sunday Pure Holidays in February 2010. Recognised by Turespaña (2023) for promoting Spain; received the Canada 150 honour from the Minister of Small Business and Tourism. Shangri-La Hotels Specialist.",
   },
   {
     name: "Purvi Jhaveri",
     role: "Director",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGFUv5iUrDBhjisHv7clGr9YnbqXdvaqvZQ&s",
+    image: "/purvi.jpeg",
     bio: "Recipient of the Women Entrepreneur Award. Premier Aussie Specialist, Swiss Travel System Excellence Expert 2024. Voice of the atelier in Express Travelworld, Forbes India and National Geographic Traveller.",
   },
   {

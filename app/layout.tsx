@@ -8,6 +8,7 @@ import { Cursor } from "@/components/providers/Cursor";
 import { PageTransition } from "@/components/providers/PageTransition";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const display = Playfair_Display({
   subsets: ["latin"],
@@ -66,6 +67,7 @@ export default function RootLayout({
             <main className="relative overflow-hidden">{children}</main>
             <Footer />
           </PageTransition>
+          <WhatsAppButton />
         </SmoothScroll>
       </body>
     </html>

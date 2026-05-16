@@ -51,11 +51,11 @@ export function Navigation() {
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
           scrolled
-            ? "bg-bone-50/85 shadow-[0_8px_30px_-15px_rgba(11,11,12,0.18)] backdrop-blur-xl"
-            : "bg-transparent"
+            ? "bg-white shadow-[0_8px_30px_-15px_rgba(11,11,12,0.18)] backdrop-blur-xl"
+            : "bg-white"
         }`}
       >
-        <div className="editorial-container flex h-[76px] items-center justify-between md:h-[88px]">
+        <div className="editorial-container flex h-[100px] items-center justify-between md:h-[120px]">
           <Logo variant="dark" />
 
           <nav className="hidden items-center gap-9 lg:flex">

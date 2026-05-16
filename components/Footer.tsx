@@ -62,24 +62,6 @@ export function Footer() {
               Tardeo Main Road, Mumbai — 400 034<br />
               +91 99206 05550 · +91 22 6529 2950
             </p>
-
-            <form className="mt-8 flex max-w-sm items-center gap-2 rounded-full border border-white/15 bg-white/5 p-1.5 backdrop-blur-md focus-within:border-mustard">
-              <input
-                type="email"
-                placeholder="Your private address"
-                aria-label="Email for the journal"
-                className="flex-1 bg-transparent px-5 py-2.5 text-sm text-bone-50 placeholder:text-bone-100/40 focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="inline-flex h-10 items-center gap-2 rounded-full bg-mustard px-5 text-[10px] font-semibold uppercase tracking-widest2 text-ink transition hover:bg-mustard-200"
-              >
-                Subscribe <ArrowUpRight size={12} />
-              </button>
-            </form>
-            <p className="mt-3 text-[11px] uppercase tracking-widest2 text-bone-100/40">
-              Quarterly Dispatches · Curated Experiences · Member Updates
-            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
